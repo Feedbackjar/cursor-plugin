@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "feedbackjar": {
+      "url": "https://mcp.feedbackjar.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${FEEDBACKJAR_API_KEY}"
+      }
+    }
+  }
+}
