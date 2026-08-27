@@ -1,0 +1,18 @@
+{
+  "name": "feedbackjar",
+  "owner": {
+    "name": "Feedbackjar",
+    "email": "hello@feedbackjar.com"
+  },
+  "metadata": {
+    "description": "Feedbackjar Cursor plugin — triage feedback from your editor",
+    "version": "0.1.1"
+  },
+  "plugins": [
+    {
+      "name": "feedbackjar",
+      "source": ".",
+      "description": "Connect Feedbackjar to Cursor. Triage bugs and feature requests, update statuses, and reply to voters from the agent."
+    }
+  ]
+}

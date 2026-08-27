@@ -26,12 +26,23 @@ Connect [Feedbackjar](https://feedbackjar.com) to Cursor. Triage bugs and featur
 
 ### Local development (this monorepo)
 
+**Option A — import folder (recommended)**
+
+1. Open **Customize** in Cursor.
+2. Add plugins from folder.
+3. Select `packages/cursor-plugin` in this monorepo.
+4. Reload Cursor if prompted.
+
+**Option B — symlink**
+
 ```bash
 mkdir -p ~/.cursor/plugins/local
 ln -s "$(pwd)/packages/cursor-plugin" ~/.cursor/plugins/local/feedbackjar
 ```
 
-Reload Cursor (**Developer: Reload Window**), then set `FEEDBACKJAR_API_KEY` under **Plugins → Configure**.
+Reload Cursor (**Developer: Reload Window**).
+
+Then set `FEEDBACKJAR_API_KEY` under **Plugins → Configure**.
 
 ## API token
 

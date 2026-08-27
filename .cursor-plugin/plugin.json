@@ -1,7 +1,7 @@
 {
   "name": "feedbackjar",
   "displayName": "Feedbackjar",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Connect Feedbackjar to Cursor. Triage bugs and feature requests, update statuses, and reply to voters from the agent.",
   "author": {
     "name": "Feedbackjar",
